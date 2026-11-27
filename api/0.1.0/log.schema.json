@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Reaction Markdown 0.1.0 log",
+  "type": "object",
+  "properties": {
+    "project": {
+      "type": "string"
+    },
+    "file": {
+      "type": "string",
+      "pattern": "^[^/\\\\]+$"
+    },
+    "llm": {
+      "type": "string"
+    },
+    "auth": {
+      "type": "string"
+    },
+    "datetime": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01]) ([01][0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9])? UTC[+-]((0?[0-9]|1[0-3])(:[0-5][0-9])?|14(:00)?)$"
+    },
+    "content": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "background": {
+          "type": "string"
+        },
+        "todo": {
+          "type": "string"
+        },
+        "result": {
+          "type": "string"
+        },
+        "validation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "request",
+        "todo",
+        "result"
+      ],
+      "additionalProperties": false
+    },
+    "thought": {
+      "type": "string"
+    },
+    "refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          },
+          "link": {
+            "type": "string"
+          },
+          "auth": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "content"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "file",
+    "llm",
+    "auth",
+    "datetime",
+    "content",
+    "refs"
+  ],
+  "additionalProperties": false
+}

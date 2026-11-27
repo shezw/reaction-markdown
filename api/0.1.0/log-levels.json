@@ -1,0 +1,58 @@
+{
+  "NONE": {
+    "zh": "无",
+    "description_zh": "关闭记录。首次使用时不创建日志，切回此级别后停止追加，已有历史保留。交互记录独立工作。",
+    "description_en": "Logging is off. Do not create a log on first use. Switching back stops appends and preserves existing history. Conversations remain available.",
+    "min_refs": 0,
+    "thought": false
+  },
+  "KEY_POINTS": {
+    "zh": "仅要点",
+    "description_zh": "只记重要要求与变更，用一句或几句短句概括核心要点。",
+    "description_en": "Keep only important requests and changes. Express each main point briefly.",
+    "min_refs": 0,
+    "thought": false
+  },
+  "CONCISE": {
+    "zh": "简洁",
+    "description_zh": "用客观、易读的短句记录重要要求与变更。次要内容和批量细节用概括或计数归并。",
+    "description_en": "Describe important requests and changes in short, factual sentences. Group minor or repetitive changes by summary or count.",
+    "min_refs": 0,
+    "thought": false
+  },
+  "EXPEDIENT": {
+    "zh": "详略得当",
+    "description_zh": "在简洁级别上，根据用户关切、上下文重要性、修改范围和影响面分配篇幅。",
+    "description_en": "Start with CONCISE. Allocate space according to the user’s concerns, contextual importance, scope and impact.",
+    "min_refs": 0,
+    "thought": false
+  },
+  "DETAILED": {
+    "zh": "详细",
+    "description_zh": "记录需求、相关背景、执行方法与细节、结果确认及评估，供后来者核对。",
+    "description_en": "Document the request, relevant background, execution method and details, outcome, verification and assessment.",
+    "min_refs": 0,
+    "thought": false
+  },
+  "EXTENDED": {
+    "zh": "延展",
+    "description_zh": "先完成详细记录，再补至少三条相关、同层次、立场或策略相互独立的材料。每条给足可核查的摘要或链接，保持客观。",
+    "description_en": "Start with DETAILED. Add at least three related, peer-level sources with independent positions or strategies. Supply enough context or links to inspect each source. Present them without evaluation.",
+    "min_refs": 3,
+    "thought": false
+  },
+  "THOUGHTFUL": {
+    "zh": "思考",
+    "description_zh": "在详细记录后，聚焦当前问题的成因、解法、公开可说明的取舍、阶段性闭环与长期经验。",
+    "description_en": "Start with DETAILED and stay on the current issue. Summarize its cause, solution, decision criteria and trade-offs, closure and lessons for future work.",
+    "min_refs": 0,
+    "thought": true
+  },
+  "EXTENDED_AND_THOUGHTFUL": {
+    "zh": "延展+思考",
+    "description_zh": "先按延展级别整理同层次材料，再根据当前问题总结取舍、阶段结论和经验。",
+    "description_en": "Complete the EXTENDED references first, then summarize trade-offs, closure and lessons for the present issue.",
+    "min_refs": 3,
+    "thought": true
+  }
+}

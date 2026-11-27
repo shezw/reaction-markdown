@@ -1,0 +1,28 @@
+{
+  "name": "reaction-markdown",
+  "displayName": "Reaction Markdown",
+  "description": "Activate RMD, select the log level and read annotation threads.",
+  "publisher": "shezw",
+  "version": "0.1.0",
+  "license": "BSD-3-Clause",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./main.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "reactionMarkdown.setLogLevel",
+        "title": "RMD: Set Document Log Level"
+      },
+      {
+        "command": "reactionMarkdown.readThread",
+        "title": "RMD: Read Annotation Thread"
+      },
+      {
+        "command": "reactionMarkdown.markSelection",
+        "title": "RMD: Mark Selection"
+      }
+    ]
+  }
+}

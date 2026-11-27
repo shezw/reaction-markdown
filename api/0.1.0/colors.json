@@ -1,0 +1,146 @@
+{
+  "paper-white": {
+    "zh": "纸白",
+    "en": "Paper white",
+    "hex": "#F6F4EC",
+    "paper": true
+  },
+  "mist-gray": {
+    "zh": "雾灰",
+    "en": "Mist gray",
+    "hex": "#E9E6DF",
+    "paper": true
+  },
+  "oat": {
+    "zh": "燕麦",
+    "en": "Oat",
+    "hex": "#E6DCCB",
+    "paper": true
+  },
+  "sand": {
+    "zh": "沙米",
+    "en": "Sand",
+    "hex": "#DCCFB8",
+    "paper": true
+  },
+  "sage": {
+    "zh": "鼠尾草",
+    "en": "Sage",
+    "hex": "#C9D3C0",
+    "paper": true
+  },
+  "olive-gray": {
+    "zh": "橄榄灰",
+    "en": "Olive gray",
+    "hex": "#A8AE84",
+    "paper": true
+  },
+  "pale-moss": {
+    "zh": "淡苔绿",
+    "en": "Pale moss",
+    "hex": "#B8C7A1",
+    "paper": true
+  },
+  "sea-salt": {
+    "zh": "浅海盐蓝",
+    "en": "Sea salt blue",
+    "hex": "#D6E3EA",
+    "paper": true
+  },
+  "mist-blue": {
+    "zh": "雾蓝",
+    "en": "Mist blue",
+    "hex": "#BFCFDA",
+    "paper": true
+  },
+  "slate-blue": {
+    "zh": "石板蓝",
+    "en": "Slate blue",
+    "hex": "#9FAFBE",
+    "paper": true
+  },
+  "apricot": {
+    "zh": "柔杏黄",
+    "en": "Soft apricot",
+    "hex": "#E8D7A8",
+    "paper": true
+  },
+  "clay-rose": {
+    "zh": "陶土灰粉",
+    "en": "Clay rose",
+    "hex": "#C9B4A6",
+    "paper": true
+  },
+  "gamboge": {
+    "zh": "藤黄",
+    "en": "Gamboge",
+    "hex": "#E7B93F",
+    "paper": false
+  },
+  "cinnabar": {
+    "zh": "朱砂",
+    "en": "Cinnabar",
+    "hex": "#C14A3D",
+    "paper": false
+  },
+  "vermilion": {
+    "zh": "朱磦",
+    "en": "Vermilion",
+    "hex": "#E16B3F",
+    "paper": false
+  },
+  "rouge": {
+    "zh": "胭脂",
+    "en": "Rouge",
+    "hex": "#B84A62",
+    "paper": false
+  },
+  "dawn-red": {
+    "zh": "曙红",
+    "en": "Dawn red",
+    "hex": "#D85C72",
+    "paper": false
+  },
+  "violet": {
+    "zh": "紫",
+    "en": "Violet",
+    "hex": "#7B5BA7",
+    "paper": false
+  },
+  "ochre": {
+    "zh": "赭石",
+    "en": "Ochre",
+    "hex": "#A46B45",
+    "paper": false
+  },
+  "dark-tea": {
+    "zh": "焦茶",
+    "en": "Dark tea",
+    "hex": "#5B4636",
+    "paper": false
+  },
+  "jade": {
+    "zh": "翡翠",
+    "en": "Jade",
+    "hex": "#2F9B7C",
+    "paper": false
+  },
+  "phthalo-blue": {
+    "zh": "酞青蓝",
+    "en": "Phthalo blue",
+    "hex": "#2376B7",
+    "paper": false
+  },
+  "indigo": {
+    "zh": "花青",
+    "en": "Indigo",
+    "hex": "#305E8C",
+    "paper": false
+  },
+  "mineral-green": {
+    "zh": "石绿",
+    "en": "Mineral green",
+    "hex": "#6BA36D",
+    "paper": false
+  }
+}

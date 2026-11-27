@@ -1,0 +1,9 @@
+{
+  "id": "reaction-markdown",
+  "name": "Reaction Markdown",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Activate RMD, select the log level and read annotation threads.",
+  "author": "shezw",
+  "isDesktopOnly": true
+}

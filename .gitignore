@@ -1,0 +1,9 @@
+# Reaction Markdown
+# .gitignore    2026-11-27
+# @link https://github.com/shezw/reaction-markdown
+# @author shezw <hello@shezw.com>
+
+.agent/
+dist/
+node_modules/
+.DS_Store

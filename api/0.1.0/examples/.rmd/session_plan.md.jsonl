@@ -1,0 +1,4 @@
+{"file":"plan.md","datetime":"2026-11-27 12:38:00 UTC+8","rmdid":"RMD-20261127-1238-3A2B3C4D","status":"new","from":"小林","llm":"","auth":"lin","content":"断网时也要能打开原文，请补到验收条件。"}
+{"file":"plan.md","datetime":"2026-11-27 12:40:00 UTC+8","rmdid":"RMD-20261127-1238-3A2B3C4D","status":"choose","from":"编辑助手","llm":"editor-model","auth":"editor","content":"验收覆盖哪种离线场景？","selections":[{"content":"本地 Markdown 可读","recommended":true,"reason":"首轮交付只承诺正文可读。"},{"content":"离线编辑并同步","recommended":false,"reason":"同步需要额外定义合并策略。"}]}
+{"file":"plan.md","datetime":"2026-11-27 12:42:00 UTC+8","rmdid":"RMD-20261127-1238-3A2B3C4D","status":"notice","from":"小林","llm":"","auth":"lin","content":"选本地 Markdown 可读。"}
+{"file":"plan.md","datetime":"2026-11-27 12:47:00 UTC+8","rmdid":"RMD-20261127-1238-3A2B3C4D","status":"completed","from":"编辑助手","llm":"editor-model","auth":"editor","content":"已把离线可读写入验收条件，并用普通 Markdown 阅读器检查正文。"}

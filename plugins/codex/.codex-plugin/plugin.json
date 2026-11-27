@@ -1,0 +1,8 @@
+{
+  "name": "reaction-markdown",
+  "version": "0.1.0",
+  "description": "Work with inline RMD annotations, conversations and document logs.",
+  "author": {"name": "shezw"},
+  "license": "BSD-3-Clause",
+  "skills": "./skills/"
+}

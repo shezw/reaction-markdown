@@ -1,0 +1,255 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Reaction Markdown 0.1.0 tag",
+  "type": "object",
+  "required": [
+    "tag",
+    "attributes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tag": {
+      "enum": [
+        "rmd-file",
+        "rmd-style",
+        "rmd"
+      ]
+    },
+    "attributes": {
+      "type": "object"
+    }
+  },
+  "definitions": {
+    "file": {
+      "type": "object",
+      "properties": {
+        "rmdid": {
+          "type": "string",
+          "pattern": "^RMD-[0-9]{8}-[0-9]{4}-[A-Z0-9]{8}$"
+        },
+        "ver": {
+          "const": "0.1.0"
+        },
+        "begin_time": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01]) ([01][0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9])? UTC[+-]((0?[0-9]|1[0-3])(:[0-5][0-9])?|14(:00)?)$"
+        },
+        "up_time": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01]) ([01][0-9]|2[0-3]):[0-5][0-9](:[0-5][0-9])? UTC[+-]((0?[0-9]|1[0-3])(:[0-5][0-9])?|14(:00)?)$"
+        },
+        "log_level": {
+          "enum": [
+            "NONE",
+            "KEY_POINTS",
+            "CONCISE",
+            "EXPEDIENT",
+            "DETAILED",
+            "EXTENDED",
+            "THOUGHTFUL",
+            "EXTENDED_AND_THOUGHTFUL"
+          ]
+        }
+      },
+      "required": [
+        "ver",
+        "rmdid",
+        "begin_time",
+        "up_time",
+        "log_level"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "rmdid": {
+          "type": "string",
+          "pattern": "^RMD-[0-9]{8}-[0-9]{4}-[A-Z0-9]{8}$"
+        },
+        "background_style": {
+          "enum": [
+            "None",
+            "Dot",
+            "Sticky",
+            "Grid"
+          ]
+        },
+        "background_color": {
+          "enum": [
+            "paper-white",
+            "mist-gray",
+            "oat",
+            "sand",
+            "sage",
+            "olive-gray",
+            "pale-moss",
+            "sea-salt",
+            "mist-blue",
+            "slate-blue",
+            "apricot",
+            "clay-rose"
+          ]
+        },
+        "ft_default": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "rmdid"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "properties": {
+        "rmdid": {
+          "type": "string",
+          "pattern": "^RMD-[0-9]{8}-[0-9]{4}-[A-Z0-9]{8}$"
+        },
+        "status": {
+          "enum": [
+            "new",
+            "notice",
+            "choose",
+            "modified",
+            "completed"
+          ]
+        },
+        "type": {
+          "enum": [
+            "focus",
+            "select",
+            "pending"
+          ]
+        },
+        "color": {
+          "anyOf": [
+            {
+              "enum": [
+                "paper-white",
+                "mist-gray",
+                "oat",
+                "sand",
+                "sage",
+                "olive-gray",
+                "pale-moss",
+                "sea-salt",
+                "mist-blue",
+                "slate-blue",
+                "apricot",
+                "clay-rose",
+                "gamboge",
+                "cinnabar",
+                "vermilion",
+                "rouge",
+                "dawn-red",
+                "violet",
+                "ochre",
+                "dark-tea",
+                "jade",
+                "phthalo-blue",
+                "indigo",
+                "mineral-green"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^rgba\\( *(?:25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9]) *, *(?:25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9]) *, *(?:25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9]) *, *(?:0(?:\\.[0-9]+)?|1(?:\\.0+)?) *\\)$"
+            }
+          ]
+        },
+        "comment": {
+          "type": "string"
+        },
+        "pen_type": {
+          "enum": [
+            "None",
+            "Solid",
+            "Water",
+            "Chalk"
+          ]
+        },
+        "water_opacity": {
+          "enum": [
+            "20",
+            "30",
+            "50",
+            "60",
+            "80"
+          ]
+        },
+        "script_type": {
+          "enum": [
+            "wave",
+            "underline",
+            "strike",
+            "brush"
+          ]
+        }
+      },
+      "required": [
+        "rmdid",
+        "status",
+        "type"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "tag": {
+            "const": "rmd-file"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "attributes": {
+            "$ref": "#/definitions/file"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tag": {
+            "const": "rmd-style"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "attributes": {
+            "$ref": "#/definitions/style"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tag": {
+            "const": "rmd"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "attributes": {
+            "$ref": "#/definitions/annotation"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "status": "draft",
+  "encoding": "UTF-8",
+  "filenameVariable": "basename including the Markdown extension",
+  "relativeTo": "parent directory of the Markdown document",
+  "sessionPath": ".rmd/session_{file}.jsonl",
+  "logPath": ".rmd/{file}.log",
+  "recordFraming": "one compact JSON object per line, append in order, LF terminator",
+  "idFormat": "RMD-YYYYMMDD-HHmm-XXXXXXXX",
+  "datetimeWrite": "YYYY-MM-DD HH:mm:ss UTC±H[:mm]",
+  "datetimeReadAlso": "YYYY-MM-DD HH:mm UTC±H[:mm]",
+  "logLevelAttribute": "log_level",
+  "logLevelReadAlias": "LOG_LEVEL",
+  "defaultWaterOpacity": "50",
+  "schemas": {
+    "tag": "tag.schema.json",
+    "session": "session.schema.json",
+    "log": "log.schema.json"
+  },
+  "colors": "colors.json",
+  "logLevels": "log-levels.json"
+}

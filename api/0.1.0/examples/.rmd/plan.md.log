@@ -1,0 +1,1 @@
+{"file":"plan.md","llm":"editor-model","auth":"editor","datetime":"2026-11-27 12:47:00 UTC+8","content":{"request":"明确首轮离线验收条件。","todo":"补充本地文件可读要求。","result":"已加入离线阅读条款。","validation":"在普通 Markdown 阅读器中可见完整条款。"},"refs":[]}

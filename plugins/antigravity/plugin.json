@@ -1,0 +1,9 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "reaction-markdown",
+  "displayName": "Reaction Markdown",
+  "version": "0.1.0",
+  "description": "Work with inline RMD annotations, conversations and document logs.",
+  "author": {"name": "shezw"},
+  "license": "BSD-3-Clause"
+}
